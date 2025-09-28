@@ -1,0 +1,47 @@
+.tomato {
+    background-color: Tomato;
+    color: white;
+    padding: 5px;
+}
+
+.orange {
+    background-color: Orange;
+    color: white;
+    padding: 5px;
+}
+
+.dodgerblue {
+    background-color: DodgerBlue;
+    color: white;
+    padding: 5px;
+}
+
+.mediumseagreen {
+    background-color: MediumSeaGreen;
+    color: white;
+    padding: 5px;
+}
+
+.gray {
+    background-color: Gray;
+    color: white;
+    padding: 5px;
+}
+
+.slateblue {
+    background-color: SlateBlue;
+    color: white;
+    padding: 5px;
+}
+
+.violet {
+    background-color: Violet;
+    color: white;
+    padding: 5px;
+}
+
+.lightgray {
+    background-color: LightGray;
+    color: black;
+    padding: 5px;
+}

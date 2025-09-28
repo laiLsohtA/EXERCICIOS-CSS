@@ -1,0 +1,14 @@
+h1 {
+    color: darkblue;
+    font-size: 2em;
+}
+
+p {
+    font-size: 1.1em;
+    color: gray;
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
